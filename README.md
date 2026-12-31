@@ -1,5 +1,7 @@
 # ArrowPar
 
+[Open ArrowPar · 在线体验](https://loaff123.github.io/arrowpar/)
+
 With eleven tables and nine rounds, switching in round 8 gives the lowest planned imbalance. If the room misses that call, imbalance rises from 2.647 to 4.531. Calling rounds 7 and 8 keeps it at or below 2.855 across every single omission in the model.
 
 ArrowPar helps a duplicate bridge director compare those choices in a Mitchell pairs session. It enumerates every legal schedule, shows which partnerships are affected by a missed call and exports the table assignments. No player names or scores are needed.
