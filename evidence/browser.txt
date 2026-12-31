@@ -1,0 +1,4 @@
+Chromium 156.0.8078.79 /arrowpar/
+{ width: 390, scans: 2, replays: 7, files: 7, errors: [] }
+{ width: 320, scans: 2, replays: 7, files: 7, errors: [] }
+{ width: 1280, scans: 2, replays: 7, files: 7, errors: [] }

@@ -1,0 +1,280 @@
+{
+  "input": {
+    "tables": 11,
+    "rounds": 9,
+    "budget": 3,
+    "on": [],
+    "off": []
+  },
+  "count": 130,
+  "nominal": {
+    "switches": [
+      8
+    ],
+    "score": 4334,
+    "worst": 7458,
+    "nominalRms": 2.64703659232139,
+    "worstRms": 4.531071864901059,
+    "misses": [
+      {
+        "round": 8,
+        "room": 7458,
+        "table": 4522,
+        "roomRms": 4.531071864901059,
+        "tableRms": 2.796543497773859
+      }
+    ],
+    "ties": 4
+  },
+  "robust": {
+    "switches": [
+      7,
+      8
+    ],
+    "score": 4598,
+    "worst": 4598,
+    "nominalRms": 2.854760911870831,
+    "worstRms": 2.854760911870831,
+    "misses": [
+      {
+        "round": 7,
+        "room": 4334,
+        "table": 4534,
+        "roomRms": 2.64703659232139,
+        "tableRms": 2.80581602869634
+      },
+      {
+        "round": 8,
+        "room": 4378,
+        "table": 4530,
+        "roomRms": 2.6827744801911,
+        "tableRms": 2.8027285936339403
+      }
+    ],
+    "ties": 4
+  },
+  "rule": {
+    "switches": [
+      9
+    ],
+    "score": 4906,
+    "worst": 7458,
+    "nominalRms": 3.07944689794757,
+    "worstRms": 4.531071864901059,
+    "misses": [
+      {
+        "round": 9,
+        "room": 7458,
+        "table": 5042,
+        "roomRms": 4.531071864901059,
+        "tableRms": 3.173600130139823
+      }
+    ]
+  },
+  "plain": {
+    "switches": [],
+    "score": 7458,
+    "worst": 7458,
+    "nominalRms": 4.531071864901059,
+    "worstRms": 4.531071864901059,
+    "misses": []
+  },
+  "frontier": [
+    {
+      "k": 0,
+      "count": 1,
+      "nominal": {
+        "switches": [],
+        "score": 7458,
+        "worst": 7458,
+        "nominalRms": 4.531071864901059,
+        "worstRms": 4.531071864901059,
+        "misses": [],
+        "ties": 1
+      },
+      "robust": {
+        "switches": [],
+        "score": 7458,
+        "worst": 7458,
+        "nominalRms": 4.531071864901059,
+        "worstRms": 4.531071864901059,
+        "misses": [],
+        "ties": 1
+      }
+    },
+    {
+      "k": 1,
+      "count": 9,
+      "nominal": {
+        "switches": [
+          8
+        ],
+        "score": 4334,
+        "worst": 7458,
+        "nominalRms": 2.64703659232139,
+        "worstRms": 4.531071864901059,
+        "misses": [
+          {
+            "round": 8,
+            "room": 7458,
+            "table": 4522,
+            "roomRms": 4.531071864901059,
+            "tableRms": 2.796543497773859
+          }
+        ],
+        "ties": 4
+      },
+      "robust": {
+        "switches": [
+          8
+        ],
+        "score": 4334,
+        "worst": 7458,
+        "nominalRms": 2.64703659232139,
+        "worstRms": 4.531071864901059,
+        "misses": [
+          {
+            "round": 8,
+            "room": 7458,
+            "table": 4522,
+            "roomRms": 4.531071864901059,
+            "tableRms": 2.796543497773859
+          }
+        ],
+        "ties": 4
+      }
+    },
+    {
+      "k": 2,
+      "count": 36,
+      "nominal": {
+        "switches": [
+          7,
+          8
+        ],
+        "score": 4598,
+        "worst": 4598,
+        "nominalRms": 2.854760911870831,
+        "worstRms": 2.854760911870831,
+        "misses": [
+          {
+            "round": 7,
+            "room": 4334,
+            "table": 4534,
+            "roomRms": 2.64703659232139,
+            "tableRms": 2.80581602869634
+          },
+          {
+            "round": 8,
+            "room": 4378,
+            "table": 4530,
+            "roomRms": 2.6827744801911,
+            "tableRms": 2.8027285936339403
+          }
+        ],
+        "ties": 4
+      },
+      "robust": {
+        "switches": [
+          7,
+          8
+        ],
+        "score": 4598,
+        "worst": 4598,
+        "nominalRms": 2.854760911870831,
+        "worstRms": 2.854760911870831,
+        "misses": [
+          {
+            "round": 7,
+            "room": 4334,
+            "table": 4534,
+            "roomRms": 2.64703659232139,
+            "tableRms": 2.80581602869634
+          },
+          {
+            "round": 8,
+            "room": 4378,
+            "table": 4530,
+            "roomRms": 2.6827744801911,
+            "tableRms": 2.8027285936339403
+          }
+        ],
+        "ties": 4
+      }
+    },
+    {
+      "k": 3,
+      "count": 84,
+      "nominal": {
+        "switches": [
+          2,
+          3,
+          9
+        ],
+        "score": 6006,
+        "worst": 6006,
+        "nominalRms": 3.7742413753208304,
+        "worstRms": 3.7742413753208304,
+        "misses": [
+          {
+            "round": 2,
+            "room": 4994,
+            "table": 5914,
+            "roomRms": 3.140691894826886,
+            "tableRms": 3.7211059593775713
+          },
+          {
+            "round": 3,
+            "room": 5214,
+            "table": 5910,
+            "roomRms": 3.288818409491811,
+            "tableRms": 3.7187785015511827
+          },
+          {
+            "round": 9,
+            "room": 4598,
+            "table": 5894,
+            "roomRms": 2.854760911870831,
+            "tableRms": 3.7094540668857445
+          }
+        ],
+        "ties": 2
+      },
+      "robust": {
+        "switches": [
+          2,
+          3,
+          9
+        ],
+        "score": 6006,
+        "worst": 6006,
+        "nominalRms": 3.7742413753208304,
+        "worstRms": 3.7742413753208304,
+        "misses": [
+          {
+            "round": 2,
+            "room": 4994,
+            "table": 5914,
+            "roomRms": 3.140691894826886,
+            "tableRms": 3.7211059593775713
+          },
+          {
+            "round": 3,
+            "room": 5214,
+            "table": 5910,
+            "roomRms": 3.288818409491811,
+            "tableRms": 3.7187785015511827
+          },
+          {
+            "round": 9,
+            "room": 4598,
+            "table": 5894,
+            "roomRms": 2.854760911870831,
+            "tableRms": 3.7094540668857445
+          }
+        ],
+        "ties": 2
+      }
+    }
+  ]
+}
